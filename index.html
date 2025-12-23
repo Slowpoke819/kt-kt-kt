@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СТИЛЬ - Минимализм и Элегантность</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">СТИЛЬ</div>
+            
+            <nav class="nav">
+                <a href="#home">ГЛАВНАЯ</a>
+                <a href="#about">О НАС</a>
+                <a href="#features">ПРЕИМУЩЕСТВА</a>
+                <a href="#gallery">ГАЛЕРЕЯ</a>
+                <a href="#contact">КОНТАКТЫ</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn menu-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    
+    <section id="home" class="hero">
+        
+        <div class="slide active">
+            <img src="https://images.unsplash.com/photo-1629922949137-e236a5ab497d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwZmFzaGlvbiUyMHBvcnRyYWl0fGVufDF8fHx8MTc2NjQ5MTI2NXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Минимализм">
+            <div class="slide-overlay"></div>
+        </div>
+        <div class="slide inactive">
+            <img src="https://images.unsplash.com/photo-1653875842174-429c1b467548?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtaW5pbWFsJTIwZmFzaGlvbiUyMG1vZGVsfGVufDF8fHx8MTc2NjQyMDU2MXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Стиль">
+            <div class="slide-overlay"></div>
+        </div>
+        <div class="slide inactive">
+            <img src="https://images.unsplash.com/photo-1603132789551-47b97377046e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwd29tYW4lMjBwb3J0cmFpdHxlbnwxfHx8fDE3NjY0MTQ0MjF8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Элегантность">
+            <div class="slide-overlay"></div>
+        </div>
+        <div class="slide inactive">
+            <img src="https://images.unsplash.com/photo-1765785900629-3ba71564c9af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBsaWZlc3R5bGUlMjBhZXN0aGV0aWN8ZW58MXx8fHwxNzY2MzkwNjY3fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Современность">
+            <div class="slide-overlay"></div>
+        </div>
+
+        
+        <div class="hero-content">
+            <h1 id="heroTitle">СОВРЕМЕННЫЙ СТИЛЬ</h1>
+            <p id="heroDesc">Откройте для себя коллекцию, где каждая деталь продумана до мелочей</p>
+            <button class="btn-primary">УЗНАТЬ БОЛЬШЕ</button>
+        </div>
+
+        
+        <button id="prevBtn" class="arrow-btn prev">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+        </button>
+        
+        <button id="nextBtn" class="arrow-btn next">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+        </button>
+
+        
+        <div class="dots">
+            <button class="dot active" data-index="0"></button>
+            <button class="dot" data-index="1"></button>
+            <button class="dot" data-index="2"></button>
+            <button class="dot" data-index="3"></button>
+        </div>
+    </section>
+
+    
+    <section id="about" class="section section-bg-gray">
+        <div class="container">
+            <div class="section-header">
+                <h2>НАША ФИЛОСОФИЯ</h2>
+                <p>Мы создаём больше, чем просто продукты — мы формируем стиль жизни современного человека.</p>
+                <div class="accent-line"></div>
+            </div>
+
+            <div class="grid grid-2">
+                <div>
+                    <h3>Что нас вдохновляет?</h3>
+                    <p style="color: #6b7280; margin-bottom: 1.5rem;">
+                        Наша миссия — сделать качественный дизайн доступным каждому. Мы верим, что 
+                        красота кроется в простоте, а настоящая роскошь — это внимание к деталям. 
+                        Каждое наше решение отражает стремление к совершенству и уважение к вашему выбору.
+                    </p>
+                    <button class="btn-black">НАША ИСТОРИЯ</button>
+                </div>
+
+                <div class="grid-images">
+                    <img src="https://images.unsplash.com/photo-1623679072629-3aaa0192a391?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjB3b3Jrc3BhY2UlMjBkZXNrfGVufDF8fHx8MTc2NjQxMzc0OHww&ixlib=rb-4.1.0&q=80&w=1080" alt="Рабочее пространство">
+                    <img src="https://images.unsplash.com/photo-1760532467646-b9e466403862?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdHlsaXNoJTIwd29tYW4lMjB3YXRjaHxlbnwxfHx8fDE3NjY0OTEyNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Стиль">
+                    <img src="https://images.unsplash.com/photo-1566554001689-b53a88dbd138?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtaW5pbWFsJTIwcHJvZHVjdCUyMGRlc2lnbnxlbnwxfHx8fDE3NjY0MjUxNjB8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Дизайн">
+                    <img src="https://images.unsplash.com/photo-1739298061757-7a3339cee982?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwdGVhbSUyMHBlb3BsZXxlbnwxfHx8fDE3NjY0OTEyNjd8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Команда">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="features" class="section">
+        <div class="container">
+            <div class="grid grid-2">
+                <div class="feature-order-2">
+                    <img src="https://images.unsplash.com/photo-1519662978799-2f05096d3636?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBhcmNoaXRlY3R1cmV8ZW58MXx8fHwxNzY2NDAxNjkyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Архитектура" class="feature-image">
+                </div>
+
+                <div class="feature-order-1 feature-list">
+                    <div class="feature-item">
+                        <div class="feature-number">1</div>
+                        <div class="feature-content">
+                            <h3>ПЕРСОНАЛЬНЫЙ ПОДХОД</h3>
+                            <p>Индивидуальные рекомендации на основе ваших предпочтений и стиля жизни.</p>
+                            <a href="#">ПОДРОБНЕЕ</a>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-number">2</div>
+                        <div class="feature-content">
+                            <h3>ЭКСКЛЮЗИВНЫЕ КОЛЛЕКЦИИ</h3>
+                            <p>Уникальные вещи, которые вы не найдёте больше нигде. Ограниченные серии для истинных ценителей.</p>
+                            <a href="#">ПОДРОБНЕЕ</a>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-number">3</div>
+                        <div class="feature-content">
+                            <h3>ПРОСТОТА ВЫБОРА</h3>
+                            <p>Удобная навигация и понятный каталог помогут найти именно то, что вам нужно.</p>
+                            <a href="#">ПОДРОБНЕЕ</a>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-number">4</div>
+                        <div class="feature-content">
+                            <h3>ГАРАНТИЯ КАЧЕСТВА</h3>
+                            <p>Каждый товар проходит строгий контроль. Мы отвечаем за то, что предлагаем.</p>
+                            <a href="#">ПОДРОБНЕЕ</a>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-number">5</div>
+                        <div class="feature-content">
+                            <h3>ДОСТАВКА ПО ВСЕМУ МИРУ</h3>
+                            <p>Быстрая и надёжная доставка в любую точку. Ваш заказ в безопасности.</p>
+                            <a href="#">ПОДРОБНЕЕ</a>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-number">6</div>
+                        <div class="feature-content">
+                            <h3>СЕРВИС ПРЕМИУМ-КЛАССА</h3>
+                            <p>Наша команда всегда на связи, чтобы помочь вам в любое время дня и ночи.</p>
+                            <a href="#">ПОДРОБНЕЕ</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="gallery" class="section section-bg-gray">
+        <div class="container">
+            <div class="section-header">
+                <h2>ВДОХНОВЕНИЕ</h2>
+                <p>Погрузитесь в мир минимализма и утончённого вкуса. Каждое изображение — это история.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1629922949137-e236a5ab497d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwZmFzaGlvbiUyMHBvcnRyYWl0fGVufDF8fHx8MTc2NjQ5MTI2NXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Коллекция 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1623679072629-3aaa0192a391?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjB3b3Jrc3BhY2UlMjBkZXNrfGVufDF8fHx8MTc2NjQxMzc0OHww&ixlib=rb-4.1.0&q=80&w=1080" alt="Коллекция 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1566554001689-b53a88dbd138?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtaW5pbWFsJTIwcHJvZHVjdCUyMGRlc2lnbnxlbnwxfHx8fDE3NjY0MjUxNjB8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Коллекция 3">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1760532467646-b9e466403862?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdHlsaXNoJTIwd29tYW4lMjB3YXRjaHxlbnwxfHx8fDE3NjY0OTEyNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Коллекция 4">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>ДАВАЙТЕ ОБСУДИМ</h2>
+                <p>Остались вопросы? Хотите сотрудничать? Напишите нам — мы всегда рады новым знакомствам.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div>
+                    <h3 style="margin-bottom: 2rem;">КАК С НАМИ СВЯЗАТЬСЯ</h3>
+                    
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <p>Email</p>
+                                <p>hello@style.ru</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p>Телефон</p>
+                                <p>+7 (495) 123-45-67</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div>
+                                <p>Адрес</p>
+                                <p>Петропавлоск-Камчатский ул.Владивостокская 17</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <form id="contactForm" class="form">
+                        <div class="form-group">
+                            <label for="name">ИМЯ</label>
+                            <input type="text" id="name" name="name" required class="form-input">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">EMAIL</label>
+                            <input type="email" id="email" name="email" required class="form-input">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">СООБЩЕНИЕ</label>
+                            <textarea id="message" name="message" required rows="5" class="form-textarea"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit">ОТПРАВИТЬ</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>© 2025 СТИЛЬ. Создано с любовью к деталям.</p>
+        </footer>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
+
